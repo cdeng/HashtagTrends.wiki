@@ -1,3 +1,5 @@
+Reference Link: http://basicodingfordummies.blogspot.com/2015/07/fetching-and-analyzing-data-with.html
+
 The endpoints of the Instagram API are very clearly defined and nicely documented (https://instagram.com/developer/?hl=en). Before starting, you can play around with the API console to get a feel of the queries you’ll want to use (https://instagram.com/developer/api-console/?hl=en).
 
 First you have to authenticate and authorize your application. If you have an Instagram account, you can quickly find your User ID and Access Token using this app - http://www.pinceladasdaweb.com.br/instagram/access-token.
