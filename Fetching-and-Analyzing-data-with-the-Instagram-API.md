@@ -39,7 +39,7 @@ import org.json.simple.parser.ParseException;
 
 public class TagFetch {
  public String base_url = "https://api.instagram.com/v1/tags/";
- public String access_token = "2288218756.5b9e1e6.b0da2d05b21f4e879778a5443b4352ce";
+ public String access_token = "X";
 //Remember to add your own access token here
  public String tag = "halloween2015";
  public String suffix_url = "/media/recent?access_token=";
@@ -317,7 +317,7 @@ public class TagFetch {
 STEPS:
 
 1. You need an access token to fetch data from Instagram. Additionally, you can search based on a tag, media-id, geo-id etc.
-2. I’ll be searching based on a list of recently tagged media. The request is of the form https://api.instagram.com/v1/tags/{tag-name}/media/recent?access_token=ACCESS-TOKEN. The tag I’m searching for is “Zara”.
+2. I’ll be searching based on a list of recently tagged media. The request is of the form https://api.instagram.com/v1/tags/{tag-name}/media/recent?access_token=ACCESS-TOKEN. The tag I’m searching for is “Halloween2015”.
 3. Results are returned as pages of JSON results. In this case I chose to access 30 pages of results although there is no hard limit on the number of pages you can access. 
 4. The function getJSONResponse(String) downloads the next page of JSON results.
 5. I’ve only collected the tagsets and caption-texts and location associated with a particular tag but you can also collect other sorts of useful information.  
