@@ -1,15 +1,16 @@
-## Reference Link
+
+### Reference Link
 [Fetching and Analyzing data with the Instagram API](http://basicodingfordummies.blogspot.com/2015/07/fetching-and-analyzing-data-with.html)
 
-## Introduction
+### Introduction
 The endpoints of the [Instagram API](https://instagram.com/developer/?hl=en) are very clearly defined and nicely documented. Before starting, you can play around with the [API console](https://instagram.com/developer/api-console/?hl=en) to get a feel of the queries you’ll want to use.
 
 First you have to authenticate and authorize your application. If you have an Instagram account, you can quickly find your User ID and Access Token using [this app](http://www.pinceladasdaweb.com.br/instagram/access-token).
 
-## Objective
+### Objective
 This code fetches the data from Instagram corresponding to a particular tag, parses the JSON response and then further analyzes it.
 
-## Procedures
+### Procedures
 To run it you’ll need to add the json-simple-1.1.1 jar to your class path. If you’re using Eclipse, here’s how to add the jar to your class path:
 
 1. Download json-simple-1.1.1 jar [here](https://code.google.com/p/json-simple/downloads/detail?name=json-simple-1.1.1.jar&can=2&q=).
@@ -238,7 +239,7 @@ public class TagFetch {
 }
 ```
 
-## Steps
+### Steps
 
 1. You need an access token to fetch data from Instagram. Additionally, you can search based on a tag, media-id, geo-id etc.
 2. I’ll be searching based on a list of recently tagged media. The request is of the form https://api.instagram.com/v1/tags/{tag-name}/media/recent?access_token=ACCESS-TOKEN. The tag I’m searching for is “parisattacks”.
