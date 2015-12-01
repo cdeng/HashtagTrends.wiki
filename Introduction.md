@@ -2,7 +2,7 @@ Social media is currently the most efficient channel to spread a news or organiz
 
 For example in the paris terrorist attack on the evening of 13 November 2015,  a twitter hashtag  #PorteOuverte was created by a “hero” called Sylvain Lapoix, and quickly spread around Paris to helped frightened people on the nearby street to find a safe shelter.
 
-PorteOuverte.png
+![](/doc/img/PorteOuverte.png)
 
 
 Although we know that hashtag is now very popular around the world, we don’t know how such popular hashtag topics growing from a single original poster in a small region and finally with thousands or millions of responses spreading throughout the world.
