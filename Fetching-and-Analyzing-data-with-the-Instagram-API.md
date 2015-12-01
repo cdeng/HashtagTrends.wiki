@@ -17,6 +17,7 @@ To run it you’ll need to add the json-simple-1.1.1 jar to your class path. If 
 
 Here’s the complete code and after that, a little bit of explanation (although the comments in the code make it fairly self-explanatory, I hope).
 
+```java
 package data;
 
 import java.io.BufferedReader;
@@ -231,6 +232,7 @@ public class TagFetch {
 		tags.TagPipeline("parisattacks");
 	}
 }
+```
 STEPS:
 
 1. You need an access token to fetch data from Instagram. Additionally, you can search based on a tag, media-id, geo-id etc.
