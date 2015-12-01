@@ -290,10 +290,10 @@ public class TagFetch {
 STEPS:
 
 1. You need an access token to fetch data from Instagram. Additionally, you can search based on a tag, media-id, geo-id etc.
-2. I’ll be searching based on a list of recently tagged media. The request is of the form https://api.instagram.com/v1/tags/{tag-name}/media/recent?access_token=ACCESS-TOKEN. The tag I’m searching for is “Halloween2015”.
-3. Results are returned as pages of JSON results. In this case I chose to access 30 pages of results although there is no hard limit on the number of pages you can access. 
+2. I’ll be searching based on a list of recently tagged media. The request is of the form https://api.instagram.com/v1/tags/{tag-name}/media/recent?access_token=ACCESS-TOKEN. The tag I’m searching for is “parisattacks”.
+3. Results are returned as pages of JSON results. In this case I chose to access 50 pages of results although there is no hard limit on the number of pages you can access. 
 4. The function getJSONResponse(String) downloads the next page of JSON results.
 5. I’ve only collected the tagsets and caption-texts and location associated with a particular tag but you can also collect other sorts of useful information.  
-6. Then we simply print the data out to “halloween2015.txt” and out on the console.
+6. Then we simply print the data out to “parisattacks.json” and out on the console.
 
 If you’re interested in developing your own side projects using the Instagram API, here’s a nice short paper you might want to have a look at - What We Instagram: A First Analysis of Instagram Photo Content and User Types (http://rakaposhi.eas.asu.edu/instagram-icwsm.pdf). 
