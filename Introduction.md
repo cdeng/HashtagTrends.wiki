@@ -8,7 +8,7 @@ PorteOuverte.png
 Although we know that hashtag is now very popular around the world, we don’t know how such popular hashtag topics growing from a single original poster in a small region and finally with thousands or millions of responses spreading throughout the world.
 
 
-We are inspired by some existing good visualization of living trend of dat such as a map visualization of sunset and sunrise pictures posted on Instagram like the image below from http://michellechandra.github.io/synchronicity.html 
+We are inspired by some existing good visualization of living trend of data such as a map visualization of sunset and sunrise pictures posted on Instagram like the image below from http://michellechandra.github.io/synchronicity.html 
 
 We feel this is a very good way to indicate the trend of data over the change of time. 
 
