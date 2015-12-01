@@ -231,7 +231,6 @@ public class TagFetch {
 		tags.TagPipeline("parisattacks");
 	}
 }
-
 STEPS:
 
 1. You need an access token to fetch data from Instagram. Additionally, you can search based on a tag, media-id, geo-id etc.
