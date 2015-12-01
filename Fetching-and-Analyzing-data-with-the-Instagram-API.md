@@ -17,18 +17,12 @@ To run it you’ll need to add the json-simple-1.1.1 jar to your class path. If 
 
 Here’s the complete code and after that, a little bit of explanation (although the comments in the code make it fairly self-explanatory, I hope).
 
-```java
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStreamReader;
-
 /** 
  * Fetches the data from Instagram corresponding to a particular tag
  * Parses the json response and then further analyzes it 
  */ 
 
 package data;
-
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.FileWriter;
