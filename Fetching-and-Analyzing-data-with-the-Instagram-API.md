@@ -166,42 +166,6 @@ public class TagFetch {
 		return next_url;
 	}
 
-//	public String printNiceByPost(int pageNum, JSONArray data_array) {
-//		String result = "";
-//		JSONObject current;
-//
-//		for (int i = 0; i < data_array.size(); i++) {
-//			current = (JSONObject) data_array.get(i);
-//
-//			// get user name
-//			JSONObject user = (JSONObject) current.get("user");
-//			String userName = (String) user.get("username");
-//
-//			// get location
-//			JSONObject loc = (JSONObject) current.get("location");
-//			String locName = "";
-//			Double locLatitude;
-//			Double locLongitude;
-//			if (loc != null) {
-//				locName = (String) loc.get("name");
-//				locLongitude = (Double) loc.get("longitude");
-//				locLatitude = (Double) loc.get("latitude");
-//			}else {
-//				continue;
-//			}
-//
-//			result += String.format("----Post %d, %d-----\n", pageNum, i + 1);
-//			result += String.format("username = %s\n", userName);
-//			result += String.format("location = %s\n", locName);
-//			result += String.format("longitude = %f\n", locLongitude);
-//			result += String.format("latitude = %f\n\n", locLatitude);
-//		}
-//
-//		return result;
-//	}
-
-
-
 	/**
 	 * Defines the tag processing pipeline for a given tag name
 	 * 
