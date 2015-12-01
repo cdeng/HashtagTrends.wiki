@@ -19,7 +19,7 @@ We feel that instead of showing the living treads, we can modify it and trace ba
 
 Another example is the visualization of taxi data from New York, like the image below from  http://fivethirtyeight.com/datalab/visualizing-a-day-in-the-life-of-a-new-york-city-cab/ .
 
-It used a bar chart on the bottom to show the money earned by the taxi driver over the day time, which we can also incorporate to show the growing number of hastags over time.
+It used a bar chart on the bottom to show the money earned by the taxi driver over the day time, which we can also incorporate to show the growing number of hashtags over time.
 ![taxi](https://github.com/cdeng/HashtagTrends/blob/master/doc/img/taxi.png)
 
 In this project we are focusing on visualization of the spreading of popular Instagrams based on specific hashtag by using D3. Apart from the features learned above, we will also show the top 20 representive hashtags over time to inform the viewers of the changing hashtag contents. The geographical influence of the hashtage will also be visualized as pie chart or bar chart revealing that whether it's more popular in a small region or a global hot trend.
