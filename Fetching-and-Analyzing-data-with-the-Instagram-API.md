@@ -244,6 +244,6 @@ public class TagFetch {
 2. I’ll be searching based on a list of recently tagged media. The request is of the form https://api.instagram.com/v1/tags/{tag-name}/media/recent?access_token=ACCESS-TOKEN. The tag I’m searching for is “parisattacks”.
 3. Results are returned as pages of JSON results. In this case I chose to access 50 pages of results although there is no hard limit on the number of pages you can access. 
 4. The function getJSONResponse(String) downloads the next page of JSON results.
-5.![JSON_result](https://github.com/cdeng/HashtagTrends/blob/master/image)
+5.![JSON_result](https://github.com/cdeng/HashtagTrends/blob/master/image/Result_image PM.png)
 5. I’ve only collected the tagsets and caption-texts and location associated with a particular tag but you can also collect other sorts of useful information.  
 6. Then we simply print the data out to “parisattacks.json” and out on the console.
