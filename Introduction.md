@@ -5,7 +5,7 @@ For example in the paris terrorist attack on the evening of 13 November 2015,  a
 PorteOuverte.png
 
 
-Although we know that hashtag is now very popular around the world, but we don’t know how such popular hashtag topics growing from a single original poster in a small region and finally with thousands or millions of responses spreading throughout the world.
+Although we know that hashtag is now very popular around the world, we don’t know how such popular hashtag topics growing from a single original poster in a small region and finally with thousands or millions of responses spreading throughout the world.
 
 
 We are inspired by some existing good visualization of living trend of dat such as a map visualization of sunset and sunrise pictures posted on Instagram like the image below from http://michellechandra.github.io/synchronicity.html 
