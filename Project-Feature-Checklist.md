@@ -9,7 +9,7 @@
   - [X] Animate area chart follows data over time
   - [X] Display top 20 pictures that have most likes
   - [ ] Show Instagram picture and its information when a circle was hovered over
-  - [ ] 
+  - [ ] Add a new hashtag using white background
 
 - [ ] Optional Features
   - [X] Allow user to zoom map
@@ -24,4 +24,8 @@
   - [ ] Add control buttons for map zooming
   - [ ] Show top 20 pictures in [carousel slider](http://tympanus.net/Development/Elastislide/)
   
+- [ ] Final Paper
+  - [ ] Screen Cast
+  - [ ] Project Site
+  - [ ] References
   
